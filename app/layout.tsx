@@ -26,6 +26,7 @@ export const metadata: Metadata = {
     "맥주집 창업",
     "주점 창업",
     "다이린 가맹문의",
+    "다이린 홈페이지",
   ],
 
   robots: {
