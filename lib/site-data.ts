@@ -17,7 +17,7 @@ const locations: Array<Omit<Branch, "address" | "hours" | "phone" | "images"> & 
   { id: "seomyeon", name: "서면사단", region: "부산", area: "부산진구", images: ["/images/seomyeon2.png"] },
   { id: "gwangan", name: "광안1사단", region: "부산", area: "수영구 광안", images: ["/images/gwangan-front.webp"] },
   { id: "gwangan-2", name: "광안2사단", region: "부산", area: "수영구 광안", images: ["/images/gwangan-2.webp"] },
-  { id: "dongnae", name: "동래사단", region: "부산", area: "동래구" },
+  { id: "dongnae", name: "동래사단", region: "부산", area: "동래구", images: ["/images/dongrae.png"] },
   { id: "buldang", name: "불당사단", region: "충남", area: "천안 불당", images: ["/images/buldang.png"] },
   { id: "jeonju", name: "웨리단길사단", region: "전북", area: "전주 웨리단길", images: ["/images/jeonju-front.webp"] },
   { id: "yulha", name: "율하사단", region: "경남", area: "김해 율하", images: ["/images/yulha-front.webp"] },
