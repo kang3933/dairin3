@@ -39,7 +39,7 @@ export const mapUrl = (branch: Branch) =>{
 
   return (
     "https://map.naver.com/p/search/" +
-    encodeURIComponent(`다이린 ${searchName} ${branch.area}`)
+    encodeURIComponent(`다이린 ${searchName}`)
   );
 };
 
