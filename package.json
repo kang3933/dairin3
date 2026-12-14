@@ -5,7 +5,8 @@
   "scripts": {
     "dev": "node scripts/dev.mjs",
     "build": "next build && node scripts/package-worker.mjs",
-    "check": "tsc --noEmit"
+    "check": "tsc --noEmit",
+    "check:seo": "node scripts/check-seo.mjs"
   },
   "dependencies": {
     "next": "16.3.4",

@@ -17,7 +17,7 @@ h1,h2,h3,p,figure,ol{margin:0}
 h1,h2,h3{font-weight:800;letter-spacing:-.055em;word-break:keep-all;line-height:1.14}
 p{word-break:keep-all}
 h1{font-size:clamp(46px,5.3vw,90px)}
-h2{font-size:clamp(34px,4.15vw,64px)}
+h2,.about-hero h1 span{font-size:clamp(34px,4.15vw,64px)}
 h3{font-size:clamp(21px,2.1vw,32px)}
 :focus-visible{outline:2px solid var(--yellow);outline-offset:5px}
 [id]{scroll-margin-top:30px}
@@ -60,6 +60,7 @@ h3{font-size:clamp(21px,2.1vw,32px)}
 .main-hero-media::after{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(0deg,#000c 0%,#0004 43%,#0001 75%)}
 .main-hero-content{pointer-events:none;position:relative;padding-bottom:max(60px,var(--hero-pad))}
 .main-hero-content a{pointer-events:auto}
+.main-hero-content .eyebrow{color:var(--yellow);margin-bottom:12px;text-shadow:0 2px 8px #000}
 .main-hero h1{font-size:min(clamp(47px,5.18vw,86px),max(29px,12vh));text-shadow:0 2px 17px #0007}
 .actions{display:flex;align-items:center;gap:clamp(13px,2.5vw,34px);margin-top:clamp(24px,2.9vw,44px)}
 .main-hero .button{min-height:clamp(49px,5.4vw,78px);padding-inline:clamp(18px,2.6vw,35px);border-radius:clamp(12px,1.8vw,25px)}
@@ -270,7 +271,7 @@ h3{font-size:clamp(21px,2.1vw,32px)}
   :root{--shell:calc(100% - 42px);--header:72px}
   body{font-size:14px}
   h1{font-size:clamp(34px,8.55vw,53px)}
-  h2{font-size:clamp(30px,7.7vw,47px)}
+  h2,.about-hero h1 span{font-size:clamp(30px,7.7vw,47px)}
   h3{font-size:clamp(20px,5vw,27px)}
   .section-pad{padding-block:clamp(65px,15vw,105px)}
   .eyebrow{font-size:14px}
@@ -281,7 +282,7 @@ h3{font-size:clamp(21px,2.1vw,32px)}
   .main-hero-media .video-poster img,.main-hero-media video{object-position:center}
   .main-hero-media::after{background:linear-gradient(0deg,#000e 0%,#0006 45%,#0001 78%)}
   .main-hero .actions{gap:9px;margin-top:24px}
-  .main-hero .button{flex:1;min-height:47px;padding-inline:8px;border-radius:8px}
+  .main-hero .button{flex:1;min-height:47px;padding-inline:8px;border-radius:8px;white-space:nowrap}
   .media-toggle{width:36px;height:36px;right:10px;bottom:10px}
   .home-beer-layout{display:grid;grid-template-columns:minmax(0,1fr);grid-template-rows:auto;gap:14px}
   .home-beer-copy{padding:0}

@@ -31,17 +31,13 @@ export const branches: Branch[] = locations.map((branch) => ({
   images: branch.images ?? [],
 }));
 
-export const mapUrl = (branch: Branch) =>{
-  const searchName = branch.name
-    .split(" · ")[0]
-    .replace(/사단/g, "")
-    .trim();
-
-  return (
-    "https://map.naver.com/p/search/" +
-    encodeURIComponent(`다이린 ${searchName}`)
-  );
+export const branchSearchName = (branch: Branch) => {
+  const searchName = branch.name.split(" · ")[0].replace(/사단/g, "").trim();
+  return `다이린 ${searchName}`;
 };
+
+export const mapUrl = (branch: Branch) =>
+  "https://map.naver.com/p/search/" + encodeURIComponent(branchSearchName(branch));
 
 export type FoodItem = {
   id: string;

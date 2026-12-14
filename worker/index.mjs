@@ -2,6 +2,7 @@ const redirects = new Map([
   ["/about", "/about/aboutdairin/"],
   ["/beer", "/menu/beer/"],
   ["/menu", "/menu/new/"],
+  ["/branches", "/about/branches/"],
   ["/stores", "/about/branches/"],
   ["/franchise", "/contact/open/"],
   ["/startup-cost", "/contact/open/#costs"],

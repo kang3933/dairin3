@@ -1,7 +1,13 @@
+import { pageMetadata, paths } from "@/lib/seo";
 import { PageIntro, TextLink } from "@/components/UI";
 import styles from "../legal.module.css";
 
-export const metadata = { title: "개인정보처리방침" };
+export const metadata = pageMetadata({
+  path: paths.privacy,
+  title: "개인정보처리방침",
+  description: "다이린 가맹 상담 신청 시 수집하는 개인정보 항목과 이용 목적, 보유 기간, 이용자의 권리를 확인하세요.",
+  keywords: ["다이린 개인정보처리방침"],
+});
 
 // 운영자가 공개용 담당자 정보와 접수 연락처를 입력합니다.
 const privacyContact = {

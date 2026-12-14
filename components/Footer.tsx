@@ -1,3 +1,4 @@
+import { instagramUrl } from "@/lib/seo";
 import { Icon } from "./Icon";
 
 export default function Footer() {
@@ -12,7 +13,7 @@ export default function Footer() {
       <div style={{ display: "flex", gap: 8 }}>
         <a
           className="icon-button footer-contact"
-          href="https://www.instagram.com/dairin_official/"
+          href={instagramUrl}
           target="_blank"
           rel="noopener noreferrer"
           aria-label="다이린 공식 인스타그램 (새 탭)"
