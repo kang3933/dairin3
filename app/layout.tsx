@@ -1,54 +1,33 @@
-
 import type { Metadata } from "next";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
+import { siteName, siteOrigin } from "@/lib/seo";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://www.dairin.co.kr"),
+  metadataBase: new URL(siteOrigin),
+  title: siteName,
+  applicationName: siteName,
+  publisher: "다이린 DAIRIN",
 
-  title: {
-    default: "다이린 DAIRIN | 달라도 다이린입니다.",
-    template: "%s · 다이린 DAIRIN",
-  },
-
-  description:
-    "기린과 아사히 생맥주를 즐기는 다이린. 대표 메뉴, 가까운 매장, 창업 안내를 확인하세요.",
-
+  // 홈의 기본 키워드입니다. 하위 페이지는 해당 주제에 맞게 따로 지정합니다.
   keywords: [
-    "다이린",
-    "DAIRIN",
-    "기린 생맥주",
-    "아사히 생맥주",
-    "일본식 생맥주",
-    "생맥주 전문점",
-    "맥주 프랜차이즈",
-    "맥주집 창업",
-    "주점 창업",
-    "다이린 가맹문의",
-    "다이린 홈페이지",
+    "다이린", "DAIRIN", "다이린 공식 홈페이지", "다이린 공식 웹사이트",
+    "다이린 홈페이지", "다이린 오피셜", "DAIRIN Beer Pub",
+    "다이린 메뉴", "다이린 생맥주", "다이린 안주", "다이린 메뉴 가격",
+    "기린 생맥주", "기린 이치방", "아사히 생맥주", "아사히 슈퍼드라이",
+    "일본식 생맥주", "생맥주 전문점", "나마비루", "프로즌 생맥주", "비어볼",
+    "다이린 매장 찾기", "다이린 지점", "부산 다이린", "서울 다이린",
+    "다이린 가맹문의", "다이린 창업 비용", "다이린 창업 상담",
+    "맥주 프랜차이즈", "맥주집 창업", "생맥주 전문점 창업", "주점 창업",
   ],
 
-  robots: {
-    index: true,
-    follow: true,
-  },
-
+  robots: { index: true, follow: true },
   verification: {
     other: {
       "naver-site-verification":
         "29a2ccf25ca6b71929be7be9db4b2bfd8cd93e9d",
     },
-  },
-
-  openGraph: {
-    title: "다이린 DAIRIN | 달라도 다이린입니다.",
-    description:
-      "기린과 아사히 생맥주를 한곳에서. 맛있는 생맥주와 합리적인 가격의 안주를 즐길 수 있는 일본식 생맥주 전문점 다이린.",
-    url: "https://www.dairin.co.kr",
-    siteName: "다이린 DAIRIN",
-    locale: "ko_KR",
-    type: "website",
   },
 };
 

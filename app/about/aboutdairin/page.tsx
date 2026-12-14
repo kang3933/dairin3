@@ -1,6 +1,13 @@
+import { pageMetadata, paths } from "@/lib/seo";
 import InlineVideo from "@/components/InlineVideo";
 
-export const metadata = { title: "다이린 회사소개" };
+export const metadata = pageMetadata({
+  path: paths.about,
+  title: "브랜드 소개",
+  description: "2025년 부산에서 시작한 일본식 생맥주 전문점 다이린의 이야기입니다. 서울까지 매장을 넓혀 온 과정과 생맥주 직배송 방식을 소개합니다.",
+  keywords: ["다이린 회사소개", "다이린 브랜드", "다이린 연혁", "부산 생맥주 전문점", "일본식 맥주집"],
+  image: { url: "/images/main-poster.webp", alt: "다이린 생맥주 바와 테이블" },
+});
 
 const milestones = [
   ["2025", "다이린의 시작.", "브랜드 론칭과 부산에서의 첫걸음."],
@@ -14,7 +21,7 @@ export default function AboutPage() {
       <div className="shell about-hero-grid">
         <div className="about-hero-copy">
           <p className="eyebrow">DAIRIN’S STORY</p>
-          <h1>다이린은<br /></h1><h2>하루하루<br />성장 중입니다.</h2>
+          <h1>다이린은<br /><span>하루하루<br />성장 중입니다.</span></h1>
           <p>좋은 맥주 한 잔에서 시작한, 더 큰 가능성의 이야기</p>
         </div>
         <InlineVideo src="/videos/dairin-about-color.mp4" poster="/images/about-color-poster.webp" label="다이린 로고 영상" className="about-video" />

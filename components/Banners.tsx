@@ -1,10 +1,14 @@
 import { Icon } from "./Icon";
 import ConsultationForm from "./ConsultationForm";
 
-export function ConsultationSection({ background = false, mobileOnly = false }: { background?: boolean; mobileOnly?: boolean }) {
+export function ConsultationSection({ background = false, mobileOnly = false, standalone = false }: {
+  background?: boolean;
+  mobileOnly?: boolean;
+  standalone?: boolean;
+}) {
   return <section id="consultation" className={`consultation-section ${background ? "consultation-background" : ""} ${mobileOnly ? "mobile-only-consult" : ""}`}>
     <div className="shell consultation-layout">
-      <h2>지금 바로<br />다이린과 함께하세요!</h2>
+      {standalone ? <h1>다이린 가맹<br />상담 신청</h1> : <h2>지금 바로<br />다이린과 함께하세요!</h2>}
       <ConsultationForm />
     </div>
   </section>;

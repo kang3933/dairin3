@@ -1,8 +1,19 @@
+import { pageMetadata, paths } from "@/lib/seo";
 import { ConsultationSection } from "@/components/Banners";
 import Catalogue from "@/components/Catalogue";
 import PhotoHero from "@/components/PhotoHero";
 
-export const metadata = { title: "맥주 메뉴" };
+export const metadata = pageMetadata({
+  path: paths.beer,
+  title: "생맥주 메뉴",
+  description: "다이린의 기린 이치방과 아사히 슈퍼드라이 생맥주를 비교해 보세요. 프로즌 나마비루부터 토마토와 레몬유자 비어볼까지 취향에 맞게 고를 수 있습니다.",
+  keywords: [
+    "다이린 맥주 메뉴", "기린 이치방 생맥주", "아사히 슈퍼드라이 생맥주",
+    "기린 프로즌 나마비루", "아사히 블랙", "아이스 생맥주", "일본 생맥주",
+    "후레시 나마비루", "토마토 비어볼", "레몬유자 비어볼",
+  ],
+  image: { url: "/images/beer-hero.webp", alt: "거품이 올라간 기린 이치방 생맥주" },
+});
 
 export default function BeerPage() {
   return <>

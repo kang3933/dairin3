@@ -1,7 +1,13 @@
+import { pageMetadata, paths } from "@/lib/seo";
 import { PageIntro, TextLink } from "@/components/UI";
 import styles from "../legal.module.css";
 
-export const metadata = { title: "이용약관" };
+export const metadata = pageMetadata({
+  path: paths.terms,
+  title: "이용약관",
+  description: "다이린 공식 홈페이지의 서비스 이용 조건, 가맹 상담 신청과 관련된 권리 및 의무를 안내합니다.",
+  keywords: ["다이린 이용약관"],
+});
 
 const termsSections = [
   {
