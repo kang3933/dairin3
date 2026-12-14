@@ -1,5 +1,8 @@
 {
   "$schema": "https://openapi.vercel.sh/vercel.json",
+  "rewrites": [
+    { "source": "/naverb5c2eb8038be4601c37764a1894bc0a1.html", "destination": "/naverb5c2eb8038be4601c37764a1894bc0a1" }
+  ],
   "redirects": [
     { "source": "/about(/)?", "destination": "/about/aboutdairin/", "permanent": true },
     { "source": "/menu(/)?", "destination": "/menu/new/", "permanent": true },
